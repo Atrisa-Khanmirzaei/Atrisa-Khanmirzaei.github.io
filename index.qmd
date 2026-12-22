@@ -2,6 +2,6 @@
 title: "About Me"
 ---
 
-Hi! I'm Atrisa.
+Hi!! I'm Atrisa.
 
 Welcome to my personal website.
