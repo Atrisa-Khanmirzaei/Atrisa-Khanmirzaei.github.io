@@ -1,0 +1,20 @@
+project:
+  type: website
+
+website:
+  title: "Atrisa Khanmirzaei"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+
+
